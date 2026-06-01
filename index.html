@@ -13,16 +13,13 @@
 }
 body{font-family:'Lato',sans-serif;background:var(--cream);color:var(--text);overflow-x:hidden}
 
-/* FLOATING PARTICLES */
 .particles{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:hidden}
 .star{position:absolute;font-size:1.2rem;animation:floatStar linear infinite;opacity:.6}
 @keyframes floatStar{0%{transform:translateY(100vh) rotate(0deg);opacity:0}10%{opacity:.6}90%{opacity:.6}100%{transform:translateY(-10vh) rotate(360deg);opacity:0}}
 
-/* MUSIC BUTTON */
 .music-btn{position:fixed;bottom:24px;right:24px;width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--deep-pink),var(--deep-purple));border:none;color:#fff;font-size:1.3rem;cursor:pointer;z-index:100;box-shadow:0 4px 15px rgba(212,105,154,.4);transition:transform .2s;display:flex;align-items:center;justify-content:center}
 .music-btn:hover{transform:scale(1.1)}
 
-/* HERO */
 .hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem 1rem;background:linear-gradient(160deg,#ffe0f0 0%,#f0dcff 40%,#ddf0ff 80%,#ddfff0 100%);overflow:hidden}
 .hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23f8a4c8' fill-opacity='0.15'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
 .crown{font-size:3rem;margin-bottom:.5rem;animation:bounce 2s infinite}
@@ -36,7 +33,6 @@ body{font-family:'Lato',sans-serif;background:var(--cream);color:var(--text);ove
 .pill span{font-weight:700;color:var(--deep-purple)}
 @keyframes fadeDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}
 
-/* COUNTDOWN */
 .section{padding:4rem 1rem;position:relative;z-index:1}
 .section-title{text-align:center;font-family:'Playfair Display',serif;font-size:clamp(1.5rem,4vw,2.2rem);color:var(--deep-purple);margin-bottom:.5rem}
 .section-sub{text-align:center;color:var(--deep-pink);font-size:.9rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2.5rem}
@@ -45,21 +41,17 @@ body{font-family:'Lato',sans-serif;background:var(--cream);color:var(--text);ove
 .countdown-num{font-family:'Playfair Display',serif;font-size:clamp(2rem,6vw,3rem);font-weight:700;color:var(--deep-pink);line-height:1}
 .countdown-label{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--deep-purple);margin-top:.3rem}
 
-/* GALLERY */
 .gallery-section{background:linear-gradient(160deg,#fff0fa,#f5eeff)}
 .gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem;max-width:900px;margin:0 auto}
 .gallery-item{aspect-ratio:1;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,var(--pink),var(--lavender));display:flex;align-items:center;justify-content:center;font-size:2.5rem;box-shadow:0 4px 15px rgba(201,168,232,.25);transition:transform .3s;cursor:pointer;border:3px solid #fff}
 .gallery-item:hover{transform:scale(1.05)}
 .gallery-item img{width:100%;height:100%;object-fit:cover}
-.gallery-placeholder{opacity:.5;font-size:.75rem;color:#fff;text-align:center;padding:1rem}
-.add-photo-hint{text-align:center;margin-top:1rem;font-size:.85rem;color:var(--deep-purple);opacity:.7;font-style:italic}
 
-/* RSVP */
 .rsvp-section{background:linear-gradient(160deg,#eef8ff,#f8f0ff)}
 .rsvp-card{max-width:560px;margin:0 auto;background:#fff;border-radius:24px;padding:2.5rem 2rem;box-shadow:0 12px 40px rgba(138,91,181,.12)}
 .form-group{margin-bottom:1.2rem}
 .form-group label{display:block;font-size:.82rem;font-weight:700;color:var(--deep-purple);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.4rem}
-.form-group input,.form-group textarea,.form-group select{width:100%;padding:.75rem 1rem;border:1.5px solid rgba(201,168,232,.5);border-radius:12px;font-family:'Lato',sans-serif;font-size:.95rem;color:var(--text);background:#fdfaff;transition:border-color .2s;outline:none}
+.form-group input,.form-group textarea{width:100%;padding:.75rem 1rem;border:1.5px solid rgba(201,168,232,.5);border-radius:12px;font-family:'Lato',sans-serif;font-size:.95rem;color:var(--text);background:#fdfaff;transition:border-color .2s;outline:none}
 .form-group input:focus,.form-group textarea:focus{border-color:var(--deep-pink);background:#fff}
 .form-group textarea{resize:vertical;min-height:90px}
 .btn-row{display:flex;flex-direction:column;gap:.8rem;margin-top:1.5rem}
@@ -72,37 +64,25 @@ body{font-family:'Lato',sans-serif;background:var(--cream);color:var(--text);ove
 .btn-ghost:hover{background:rgba(248,164,200,.3)}
 .success-msg{display:none;text-align:center;padding:1.5rem;background:linear-gradient(135deg,#e8fff4,#f0e8ff);border-radius:16px;color:var(--deep-purple);font-family:'Playfair Display',serif;font-size:1.1rem}
 
-/* MAP */
-.map-section{background:var(--cream)}
-.map-wrap{max-width:800px;margin:0 auto;border-radius:20px;overflow:hidden;box-shadow:0 8px 30px rgba(138,91,181,.15)}
-.map-wrap iframe{width:100%;height:360px;border:none;display:block}
-.map-actions{display:flex;gap:1rem;justify-content:center;margin-top:1.5rem;flex-wrap:wrap}
-.map-actions .btn{width:auto;padding:.75rem 1.8rem}
-
-/* FOOTER */
 footer{background:linear-gradient(135deg,var(--deep-pink),var(--deep-purple));color:#fff;text-align:center;padding:3rem 1rem}
 footer h3{font-family:'Playfair Display',serif;font-size:1.6rem;margin-bottom:.5rem}
 footer p{font-size:.88rem;opacity:.85;margin-bottom:.3rem}
 .footer-hearts{font-size:1.5rem;margin-top:1rem;animation:bounce 2s infinite}
 
-/* CONFETTI CANVAS */
 #confetti-canvas{position:fixed;top:0;left:0;pointer-events:none;z-index:999;width:100%;height:100%}
 </style>
 </head>
 <body>
 
 <canvas id="confetti-canvas"></canvas>
-
-<!-- Floating Particles -->
 <div class="particles" id="particles"></div>
 
-<!-- Music Button -->
 <button class="music-btn" id="musicBtn" aria-label="Play/Pause Music" title="Play background music">🎵</button>
 <audio id="bgMusic" loop>
   <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg"/>
 </audio>
 
-<!-- ========== HERO ========== -->
+<!-- HERO -->
 <section class="hero">
   <div style="position:relative;z-index:2">
     <div class="crown">👑</div>
@@ -121,7 +101,7 @@ footer p{font-size:.88rem;opacity:.85;margin-bottom:.3rem}
   </div>
 </section>
 
-<!-- ========== COUNTDOWN ========== -->
+<!-- COUNTDOWN -->
 <section class="section">
   <h2 class="section-title">The Magical Day Arrives In…</h2>
   <p class="section-sub">✨ counting down ✨</p>
@@ -133,31 +113,21 @@ footer p{font-size:.88rem;opacity:.85;margin-bottom:.3rem}
   </div>
 </section>
 
-<!-- ========== GALLERY ========== -->
+<!-- GALLERY -->
 <section class="section gallery-section">
   <h2 class="section-title">Our Little Princess 📸</h2>
   <p class="section-sub">🌸 photo gallery 🌸</p>
   <div class="gallery-grid">
-    <div class="gallery-item">
-  <img src="1 (1244 of 494).jpg" alt="Shaina"/>
-</div>
-    <div class="gallery-item">
-  <img src="45433248-246d-4ca8-9da0-7d0782e2c08c.jfif" alt="Shaina"/>
-</div>
-    <div class="gallery-item">
-  <img src="5e4b0fe2-ec89-44d7-a242-ecc9754f3cdf.jfif" alt="Shaina"/>
-</div>
-    <div class="gallery-item">
-  <img src="ece1711e-55dc-490d-85f5-500751987e39.jfif" alt="Shaina"/>
-</div>
-    <div class="gallery-item">
-  <img src="1 (1481 of 494).jpg" alt="Shaina"/>
-</div>
-    <div class="gallery-item">
-  <img src="48f07c2a-2fe5-4173-8696-18a58b7fbff3.jfif" alt="Shaina"/>
-</div>
+    <div class="gallery-item"><img src="1 (1244 of 494).jpg" alt="Shaina"/></div>
+    <div class="gallery-item"><img src="45433248-246d-4ca8-9da0-7d0782e2c08c.jfif" alt="Shaina"/></div>
+    <div class="gallery-item"><img src="5e4b0fe2-ec89-44d7-a242-ecc9754f3cdf.jfif" alt="Shaina"/></div>
+    <div class="gallery-item"><img src="ece1711e-55dc-490d-85f5-500751987e39.jfif" alt="Shaina"/></div>
+    <div class="gallery-item"><img src="1 (1481 of 494).jpg" alt="Shaina"/></div>
+    <div class="gallery-item"><img src="48f07c2a-2fe5-4173-8696-18a58b7fbff3.jfif" alt="Shaina"/></div>
+  </div>
+</section>
 
-<!-- ========== RSVP ========== -->
+<!-- RSVP -->
 <section class="section rsvp-section" id="rsvp">
   <h2 class="section-title">Will You Join Us? 💌</h2>
   <p class="section-sub">🎊 kindly reply by june 14 🎊</p>
@@ -181,7 +151,6 @@ footer p{font-size:.88rem;opacity:.85;margin-bottom:.3rem}
       </div>
       <div class="btn-row">
         <button class="btn btn-primary" onclick="submitRSVP()">✨ Confirm Attendance ✨</button>
-        <button class="btn btn-secondary" onclick="openMaps()">🗺️ Open Google Maps</button>
         <button class="btn btn-ghost" onclick="saveCalendar()">📅 Save to Calendar</button>
       </div>
     </div>
@@ -192,23 +161,7 @@ footer p{font-size:.88rem;opacity:.85;margin-bottom:.3rem}
   </div>
 </section>
 
-<!-- ========== MAP ========== -->
-<section class="section map-section">
-  <h2 class="section-title">Where the Party Is 📍</h2>
-  <p class="section-sub">🌟 venue 🌟</p>
-  <div class="map-wrap">
-    <iframe
-      src="https://www.google.com/maps/embed/v1/search?q=Jollibee+Malanday+Valenzuela+City&key=AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY"
-      allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-    </iframe>
-  </div>
-  <div class="map-actions">
-    <button class="btn btn-primary" onclick="openMaps()" style="background:linear-gradient(135deg,#34a853,#1a6e2e)">🗺️ Open Google Maps</button>
-  </div>
-  <p style="text-align:center;margin-top:1rem;color:var(--deep-purple);font-size:.88rem">📌 Jollibee Malanday, Valenzuela City</p>
-</section>
-
-<!-- ========== FOOTER ========== -->
+<!-- FOOTER -->
 <footer>
   <h3>Shaina's Fairy Tale Begins 🧚‍♀️</h3>
   <p>June 21, 2026 · 11:00 AM</p>
@@ -218,7 +171,6 @@ footer p{font-size:.88rem;opacity:.85;margin-bottom:.3rem}
 </footer>
 
 <script>
-/* ---- Floating Particles ---- */
 const emojis=['✨','🌸','🦋','⭐','🌟','💫','🎀','🌺','💖'];
 const wrap=document.getElementById('particles');
 for(let i=0;i<18;i++){
@@ -232,7 +184,6 @@ for(let i=0;i<18;i++){
   wrap.appendChild(s);
 }
 
-/* ---- Countdown ---- */
 function updateCountdown(){
   const target=new Date('2026-06-21T11:00:00+08:00');
   const now=new Date();
@@ -248,7 +199,6 @@ function updateCountdown(){
 }
 updateCountdown();setInterval(updateCountdown,1000);
 
-/* ---- Music ---- */
 const audio=document.getElementById('bgMusic');
 const btn=document.getElementById('musicBtn');
 let playing=false;
@@ -257,7 +207,6 @@ btn.addEventListener('click',()=>{
   else{audio.play().then(()=>{btn.textContent='⏸️';playing=true;}).catch(()=>{});}
 });
 
-/* ---- RSVP ---- */
 function submitRSVP(){
   const name=document.getElementById('guestName').value.trim();
   if(!name){alert('Please enter your name 💕');return;}
@@ -267,18 +216,12 @@ function submitRSVP(){
   launchConfetti();
 }
 
-/* ---- Maps ---- */
-function openMaps(){
-  window.open('https://www.google.com/maps/search/Jollibee+Malanday+Valenzuela+City','_blank');
-}
-
-/* ---- Save Calendar ---- */
 function saveCalendar(){
   const ics=[
     'BEGIN:VCALENDAR','VERSION:2.0','BEGIN:VEVENT',
     'DTSTART:20260621T030000Z','DTEND:20260621T060000Z',
-    'SUMMARY:Shaina\\'s 1st Birthday - Fairy Tale Party',
-    'DESCRIPTION:Join us for Shaina L. Fernandez\\'s magical 1st birthday!',
+    "SUMMARY:Shaina's 1st Birthday - Fairy Tale Party",
+    "DESCRIPTION:Join us for Shaina L. Fernandez's magical 1st birthday!",
     'LOCATION:Jollibee Malanday\\, Valenzuela City',
     'END:VEVENT','END:VCALENDAR'
   ].join('\r\n');
@@ -289,7 +232,6 @@ function saveCalendar(){
   a.click();
 }
 
-/* ---- Confetti ---- */
 function launchConfetti(){
   const canvas=document.getElementById('confetti-canvas');
   const ctx=canvas.getContext('2d');
@@ -322,7 +264,6 @@ function launchConfetti(){
   draw();
 }
 
-/* ---- Smooth Scroll ---- */
 document.querySelectorAll('a[href^="#"]').forEach(a=>{
   a.addEventListener('click',e=>{
     e.preventDefault();
